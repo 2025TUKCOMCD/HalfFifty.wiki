@@ -75,3 +75,39 @@
 }
 ```
 
+
+### 3. Login User
+**\- 유저 로그인**
+- **Endpoint:** `/user/login`
+- **Method:** `Get`
+- **Request:**
+    - `appleId`: String
+    - `password`: String
+
+- **Request Example:**
+```json
+{
+    "appleId" : "dbtngus6",
+    "password" : "1234"
+}
+```
+- **Response:**
+  - `success`: Boolean
+  - `message`: String
+  - `userId`: UUID (unique)
+- **Response Success Example:**
+```json
+{
+    "success": true,
+    "message": "유저 로그인 성공",
+    "userId": "8f373112-8e93-4444-a403-a986f8bea4a3"
+}
+```
+- **Response Fail Example:**
+```json
+{
+    "success": false,
+    "message": "유저 로그인 실패",
+    "userId": null
+}
+```
